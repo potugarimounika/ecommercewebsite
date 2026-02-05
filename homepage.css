@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#nav-container {
+    height: 70px;
+    width: 100%;
+    background-color: lightcyan;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+input {
+    height: 40px;
+    width: 350px;
+    border-radius: 7px;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    padding-left: 10px;
+}
+
+#nav-container>i {
+    font-size: 30px;
+
+}
+
+.search {
+    height: inherit;
+    width: 45%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.search>input {
+    height: 45px;
+    width: 98%;
+    font-size: 20px;
+    border: none;
+    outline: none;
+    background-color: rgba(236, 234, 234, 0.955);
+    border-radius: 0 7px 7px 0;
+}
+
+.search>i {
+    background-color: rgba(236, 234, 234, 0.955);
+    font-size: 25px;
+    height: 45px;
+    width: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 7px 0 0 7px;
+}
+
+#cnt {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+.card {
+    background-color: white;
+    height: 250px;
+    width: 220px;
+    box-shadow: 0 0 3px 3px gray;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card>h2 {
+    font-size: 14px;
+    font-family: sans-serif;
+}
+
+.rating {
+    background-color: green;
+    padding: 5px 8px;
+    color: white;
+    border-radius: 7px;
+}
+
+P {
+    font-family: sans-serif;
+
+}
+
+.viewmore {
+    background-color: blue;
+    border-radius: 7px;
+    border: none;
+    padding: 5px 8px;
+    font-size: 16px;
+    color: white;
+}
+
+article {
+    display: flex;
+    gap: 20px;
+}
+
+a {
+    color: black;
+    font-size: 30px;
+}
